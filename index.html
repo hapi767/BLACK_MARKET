@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLACK MARKET</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #101114;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #191a20;
+            padding: 22px;
+            border-bottom: 1px solid #30313a;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #ff9d00;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #aaa;
+            margin-bottom: 0;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        .search {
+            width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #393a43;
+            background: #202127;
+            color: white;
+            font-size: 16px;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 12px;
+        }
+
+        .category {
+            background: #202127;
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            border: 1px solid #33343c;
+            cursor: pointer;
+        }
+
+        .category:hover {
+            border-color: #ff9d00;
+        }
+
+        .welcome {
+            background: linear-gradient(120deg, #33200c, #202127);
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 25px;
+        }
+
+        .welcome h2 {
+            margin-top: 0;
+            color: #ff9d00;
+        }
+
+        .add {
+            background: #ff9d00;
+            color: black;
+            border: none;
+            padding: 14px 20px;
+            border-radius: 9px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            color: #777;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BLACK MARKET</h1>
+    <p>Торговая площадка Black Russia</p>
+</header>
+
+<main>
+    <input class="search" type="text"
+        placeholder="Поиск объявлений...">
+
+    <section class="welcome">
+        <h2>Добро пожаловать!</h2>
+        <p>Покупай, продавай и обменивай игровые товары.</p>
+        <button class="add">+ Разместить объявление</button>
+    </section>
+
+    <h2>Категории</h2>
+
+    <section class="categories">
+        <div class="category">🚗 Автомобили</div>
+        <div class="category">🏠 Недвижимость</div>
+        <div class="category">🔫 Оружие</div>
+        <div class="category">💰 Игровая валюта</div>
+        <div class="category">👕 Одежда</div>
+        <div class="category">📦 Разное</div>
+    </section>
+
+    <h2>Объявления</h2>
+    <p>Скоро здесь появятся первые предложения!</p>
+</main>
+
+<footer>
+    BLACK MARKET © 2026
+</footer>
+
+</body>
+</html>
